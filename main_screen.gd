@@ -11,7 +11,7 @@ extends PanelContainer
 @export var error_dialog: AcceptDialog
 @export var create_folder_check: CheckButton
 
-const gd_gen_repository_url: String = "https://github.com/pliduino/gd-gen.git"
+const gd_gen_repository_url: String = "https://github.com/zko-jin/gd-gen.git"
 const godot_cpp_repository_url: String = "https://github.com/godotengine/godot-cpp.git"
 
 var base_path: String
